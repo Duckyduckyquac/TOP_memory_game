@@ -1,4 +1,5 @@
 ## API Documentation
+
 - For the documentation of the API used, refer to the pokeApi website
 
 pokeApi documentation section about pokemon_retrieve

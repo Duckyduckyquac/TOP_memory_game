@@ -37,4 +37,8 @@ function generateRandomNumber(min, max) {
   return Math.floor(Math.random() * (max - min) + min);
 }
 
-export {retrievePokemonInformation, filterPokemonInformation, generateRandomNumber};
+export {
+  retrievePokemonInformation,
+  filterPokemonInformation,
+  generateRandomNumber,
+};

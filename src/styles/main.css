@@ -1,0 +1,24 @@
+/* main.css */
+
+/* global reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* debug utility */
+* {
+  outline: 2px dotted lightblue;
+}
+
+/* Global Variables */
+
+:root{
+    --color-main-bg: black;
+    --color-card-bg: gray;
+    --color-accent: white;
+
+    --color-main-text: white;
+    --color-text-in-card: black;
+}

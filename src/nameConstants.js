@@ -12,6 +12,11 @@ const NAME_CONSTANTS = {
     MAXIMUM_ID: 1025,
   },
   NUMBER_OF_GAME_CARDS: 10,
+  GAME_END_CHARACTERISTICS: {
+    WIN: "win",
+    LOSE: "lose",
+    EMPTY: null,
+  },
 };
 
 export default NAME_CONSTANTS;

@@ -9,11 +9,9 @@ let {
   generateRandomNumber,
 } = apiHandler;
 
-
-// exposed function 
+// exposed function
 
 async function initializeGameCards() {
-
   let pokemonIdsToRetrieve = generatePokemonIdsToRetrieve();
 
   let retrievedPokemonInformationEntries =
@@ -28,7 +26,7 @@ async function initializeGameCards() {
       filteredRetrievedPokemonInformationEntries,
     );
 
-  if(convertedPokemonInformationIntoGameCards === null){
+  if (convertedPokemonInformationIntoGameCards === null) {
     return;
   }
   return convertedPokemonInformationIntoGameCards;
@@ -42,7 +40,7 @@ async function initializeGameCards() {
 function generatePokemonIdsToRetrieve() {
   let usedPokemonIds = [];
 
-  while (usedPokemonIds.length <= NAME_CONSTANTS.NUMBER_OF_GAME_CARDS) {
+  while (usedPokemonIds.length <= NAME_CONSTANTS.NUMBER_OF_GAME_CARDS - 1) {
     let randomPokemonId = generateRandomNumber(
       NAME_CONSTANTS.POKEMON_ID.MINIMUM_ID,
       NAME_CONSTANTS.POKEMON_ID.MAXIMUM_ID + 1,

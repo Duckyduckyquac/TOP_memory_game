@@ -1,35 +1,52 @@
 import { useEffect, useState } from "react";
 import shuffle from "lodash/shuffle";
 import * as orchestrator from "../api/orchestrator";
+import NAME_CONSTANTS from "../nameConstants";
 
 function useGameCards() {
   const [gameCards, setGameCards] = useState([]);
-  const [gameIsFinished, setGameIsFinished] = useState(false);
+  const [gameIsFinished, setGameIsFinished] = useState({
+    status: false,
+    characteristic: null,
+  });
   const [currentScore, setCurrentScore] = useState(0);
-  const [allTimeHighestScore, setAllTimeHighestScore] = useState(0);
+  const [highestScore, setAllTimeHighestScore] = useState(0);
+
+  const [newGameButtonIsDisabled, setNewGameButtonIsDisabled] = useState(false);
 
   useEffect(function () {
     handleNewDeck();
   }, []);
 
   // exposed functions
-    function resetAllTimeHighestScore(){
+  function handleResetAllTimeHighestScore() {
     setAllTimeHighestScore(0);
     return;
   }
 
   async function handleNewDeck() {
+    setNewGameButtonIsDisabled(true);
     let newGameCards = await orchestrator.initializeGameCards();
     if (newGameCards === null || newGameCards === undefined) {
+      setNewGameButtonIsDisabled(false);
       return;
     }
+
+    setNewGameButtonIsDisabled(false);
+
     _resetScore();
     setGameCards(newGameCards);
-    setGameIsFinished(false);
+
+    let gameFinishedObject = {
+      status: false,
+      characteristic: NAME_CONSTANTS.GAME_END_CHARACTERISTICS.EMPTY,
+    };
+
+    setGameIsFinished(gameFinishedObject);
   }
 
   function handleGameCardSelected(uuidToUpdate = null) {
-    if (gameIsFinished) {
+    if (gameIsFinished.status==true) {
       return;
     }
 
@@ -46,7 +63,12 @@ function useGameCards() {
     let targetedCard = gameCards[indexOfTargetedCard];
 
     if (_hasLoseCondition(targetedCard)) {
-      setGameIsFinished(true);
+      let gameFinishedObject = {
+        status: true,
+        characteristic: NAME_CONSTANTS.GAME_END_CHARACTERISTICS.LOSE,
+      };
+      setGameIsFinished(gameFinishedObject);
+
       return;
     }
 
@@ -64,7 +86,11 @@ function useGameCards() {
     let newScore = currentScore + 1;
 
     if (_hasWinCondition(newScore)) {
-      setGameIsFinished(true);
+      let gameFinishedObject = {
+        status: true,
+        characteristic: NAME_CONSTANTS.GAME_END_CHARACTERISTICS.WIN,
+      };
+      setGameIsFinished(gameFinishedObject);
     }
 
     _updateScore(newScore);
@@ -109,7 +135,7 @@ function useGameCards() {
   }
 
   function _updateAllTimeHighestScore(newScore) {
-    if (newScore > allTimeHighestScore) {
+    if (newScore > highestScore) {
       setAllTimeHighestScore(newScore);
     }
     return;
@@ -135,8 +161,9 @@ function useGameCards() {
     gameCards,
     gameIsFinished,
     currentScore,
-    allTimeHighestScore,
-    resetAllTimeHighestScore,
+    highestScore,
+    newGameButtonIsDisabled,
+    handleResetAllTimeHighestScore,
     handleNewDeck,
     handleGameCardSelected,
   };

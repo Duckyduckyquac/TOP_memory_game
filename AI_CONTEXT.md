@@ -1,4 +1,3 @@
-
 # `src/` Context
 
 ## File Tree
@@ -66,9 +65,7 @@ function generateRandomNumber(min, max) {
 ### `src/components/App.jsx`
 
 ```jsx
-function App() {
-    
-}
+function App() {}
 
 export default App;
 ```
@@ -76,9 +73,7 @@ export default App;
 ### `src/components/AppFooter.jsx`
 
 ```jsx
-function AppFooter({}){
-    
-}
+function AppFooter({}) {}
 
 export default AppFooter;
 ```
@@ -86,10 +81,9 @@ export default AppFooter;
 ### `src/components/AppHeader.jsx`
 
 ```jsx
-function AppHeader({}){
-}
+function AppHeader({}) {}
 
-export default AppHeader
+export default AppHeader;
 ```
 
 ### `src/hooks/useGameCards.jsx`
@@ -97,9 +91,8 @@ export default AppHeader
 ```jsx
 import { useState } from "react";
 
-function useGameCards(){
-    const [gameCards, setGameCards] = useState({});
-
+function useGameCards() {
+  const [gameCards, setGameCards] = useState({});
 }
 ```
 
@@ -126,7 +119,6 @@ class GameCard {
   markAsUnselected() {
     return new GameCard(this.uuid, this.imageUrl, false);
   }
-  
 }
 ```
 
@@ -153,7 +145,7 @@ const NAME_CONSTANTS = {
   FILTERED_POKEMON_OBJECT_KEYS: {
     POKEMON_ID: "pokemonId",
     POKEMON_NAME: "pokemonName",
-    POKEMON_FRONT_SPRITE: "pokemonFrontSprite"
+    POKEMON_FRONT_SPRITE: "pokemonFrontSprite",
   },
 };
 

@@ -14,13 +14,24 @@ class GameCard {
   }
 
   markAsSelected() {
-    return new GameCard(this.uuid, this.pokemonName, this.pokemonId, this.imageUrl, true);
+    return new GameCard(
+      this.uuid,
+      this.pokemonName,
+      this.pokemonId,
+      this.imageUrl,
+      true,
+    );
   }
 
   markAsUnselected() {
-    return new GameCard(this.uuid, this.pokemonName, this.pokemonId, this.imageUrl, false);
+    return new GameCard(
+      this.uuid,
+      this.pokemonName,
+      this.pokemonId,
+      this.imageUrl,
+      false,
+    );
   }
-  
 }
 
 export default GameCard;
