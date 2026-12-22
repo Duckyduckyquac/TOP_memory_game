@@ -6,4 +6,6 @@
     gap: var(--spacing-size-1);
 
     padding: var(--spacing-size-1);
+
+    flex-grow:1;
 }

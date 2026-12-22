@@ -5,3 +5,7 @@
   background-color: var(--color-main-bg);
   color: var(--color-main-text);
 }
+
+body{
+  background-color: var(--color-main-bg);
+}
