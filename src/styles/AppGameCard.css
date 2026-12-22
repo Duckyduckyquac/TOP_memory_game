@@ -9,7 +9,6 @@
   align-items: center;
   gap: var(--spacing-size-1);
 
-  height: clamp(320px, 10rem, 320px);
 
   background-color: var(--color-card-bg);
   color: var(--color-text-in-card);
