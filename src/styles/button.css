@@ -1,0 +1,22 @@
+/* button.css */
+
+.button {
+  background-color: var(--color-main-bg);
+  color: var(--color-main-text);
+  outline: 2px solid var(--color-accent);
+  border-radius: var(--border-radius-standard);
+
+  font-size: var(--font-size-1);
+
+  transition-property: transform;
+  transition-duration: var(--duration-standard-button-duration);
+  transition-timing-function: ease-in-out;
+}
+
+.button:hover {
+  transform: scale(var(--scale-standard-button-scale-up));
+}
+
+.button:active {
+  transform: scale(var(--scale-standard-button-scale-down));
+}

@@ -46,7 +46,7 @@ function useGameCards() {
   }
 
   function handleGameCardSelected(uuidToUpdate = null) {
-    if (gameIsFinished.status==true) {
+    if (gameIsFinished.status == true) {
       return;
     }
 

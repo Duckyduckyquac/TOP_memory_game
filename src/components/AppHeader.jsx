@@ -1,5 +1,9 @@
 import ActionButtons from "./ActionButtons";
-function AppHeader({newGameButtonIsDisabled, onNewDeck, onResetAllTimeHighestScore }) {
+function AppHeader({
+  newGameButtonIsDisabled,
+  onNewDeck,
+  onResetAllTimeHighestScore,
+}) {
   return (
     <header className="header app-header">
       <h1 className="h1 app-header__h1">Memory Card Game</h1>
@@ -9,7 +13,7 @@ function AppHeader({newGameButtonIsDisabled, onNewDeck, onResetAllTimeHighestSco
       </p>
 
       <ActionButtons
-        newGameButtonIsDisabled = {newGameButtonIsDisabled}
+        newGameButtonIsDisabled={newGameButtonIsDisabled}
         onNewDeck={onNewDeck}
         onResetAllTimeHighestScore={onResetAllTimeHighestScore}
       />

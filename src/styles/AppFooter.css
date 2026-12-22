@@ -1,0 +1,11 @@
+.app-footer{
+    text-align: center;
+    padding: var(--spacing-size-1);
+    font-size: var(--font-size-1);
+}
+
+.app-footer__a{
+    color: var(--color-main-text);
+    font-weight: bold;
+    text-decoration: none;
+}

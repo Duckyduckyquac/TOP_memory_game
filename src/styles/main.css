@@ -8,17 +8,40 @@
 }
 
 /* debug utility */
-* {
+/* comment out when not in use */
+
+/* * {
   outline: 2px dotted lightblue;
-}
+} */
 
 /* Global Variables */
 
-:root{
-    --color-main-bg: black;
-    --color-card-bg: gray;
-    --color-accent: white;
+:root {
+  --color-main-bg: black;
+  --color-card-bg: gray;
+  --color-accent: white;
 
-    --color-main-text: white;
-    --color-text-in-card: black;
+  --color-main-text: white;
+  --color-text-in-card: black;
+
+  --spacing-size-0: 0.5rem;
+  --spacing-size-1: 1rem;
+  --spacing-size-2: 1.5rem;
+
+  --font-size-1: 1rem;
+  --font-size-2: 1.25rem;
+  --font-size-3: 1.5rem;
+
+  --scale-standard-button-scale-up: 105%;
+  --scale-standard-button-scale-down: 95%;
+
+  --scale-standard-app-game-card-scale-up: 105%;
+  --scale-standard-app-game-card-scale-down: 95%;
+
+  --duration-standard-button-duration: 100ms;
+  --duration-standard-app-game-card-duration: 100ms;
+
+  --border-radius-standard: 10px;
+
+  --width-app-game-card: clamp(160px, 100%, 1000px);
 }

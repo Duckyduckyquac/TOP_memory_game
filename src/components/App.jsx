@@ -8,6 +8,17 @@ import ScoreCard from "./ScoreCard";
 import GameFinishedModal from "./GameFinishedModal";
 import NAME_CONSTANTS from "../nameConstants";
 
+import "../styles/main.css";
+import "../styles/App.css";
+import "../styles/CardTray.css";
+import "../styles/AppHeader.css";
+import "../styles/ActionButtons.css";
+import "../styles/button.css";
+import '../styles/ScoreCard.css';
+import '../styles/AppFooter.css';
+import '../styles/AppGameCard.css';
+import '../styles/GameFinishedModal.css'
+
 function App() {
   const {
     gameCards,
@@ -62,7 +73,7 @@ function App() {
       <ScoreCard currentScore={currentScore} highestScore={highestScore} />
 
       <CardTray
-        newGameButtonIsDisabled = {newGameButtonIsDisabled}
+        newGameButtonIsDisabled={newGameButtonIsDisabled}
         gameCards={gameCards}
         onGameCardSelected={handleGameCardSelected}
       />

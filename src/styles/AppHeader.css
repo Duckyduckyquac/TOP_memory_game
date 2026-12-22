@@ -1,0 +1,13 @@
+/* AppHeader.css */
+
+.app-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+
+  gap: var(--spacing-size-1);
+
+  padding: var(--spacing-size-1);
+}

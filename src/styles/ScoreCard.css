@@ -1,0 +1,35 @@
+.score-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-size-1);
+  align-content: center;
+  
+  width: fit-content;
+
+  padding: var(--spacing-size-1);
+  margin: var(--spacing-size-1);
+
+  outline: 2px solid var(--color-accent);
+  border-radius: var(--border-radius-standard);
+
+  font-size: var(--font-size-1);
+}
+
+.score-card__p {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--spacing-size-1);
+  width: fit-content;
+
+  font-weight: bold;
+}
+
+.p__span {
+  font-weight: bold;
+  text-align: center;
+  padding: var(--spacing-size-0);
+  border-radius: var(--border-radius-standard);
+  outline: 2px solid var(--color-accent);
+  font-size: var(--font-size-3);
+}

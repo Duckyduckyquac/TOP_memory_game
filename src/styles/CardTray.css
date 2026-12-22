@@ -1,0 +1,9 @@
+/* CardTray.css */
+
+.card-tray {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: var(--spacing-size-1);
+
+    padding: var(--spacing-size-1);
+}

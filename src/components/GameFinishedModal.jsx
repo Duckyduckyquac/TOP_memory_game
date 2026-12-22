@@ -1,4 +1,8 @@
-function GameFinishedModal({ message = null, newGameButtonIsDisabled, onNewDeck = null }) {
+function GameFinishedModal({
+  message = null,
+  newGameButtonIsDisabled,
+  onNewDeck = null,
+}) {
   return (
     <div className="modal game-finished-modal">
       <p className="p game-finished-modal__p">{message}</p>
