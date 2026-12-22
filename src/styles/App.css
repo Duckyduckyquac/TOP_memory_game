@@ -4,6 +4,7 @@
   flex-direction: column;
   background-color: var(--color-main-bg);
   color: var(--color-main-text);
+  height: 100vh;
 }
 
 body{
